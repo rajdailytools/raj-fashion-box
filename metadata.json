@@ -1,0 +1,6 @@
+{
+  "name": "RajFashionBox",
+  "description": "Discover Your Style. Dress With Confidence. Smart online fashion tools for outfit planning, clothing measurements, colour matching, wardrobe organization and personal styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

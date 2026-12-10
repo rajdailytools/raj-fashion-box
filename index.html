@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RajFashionBox — Explore Fashion, Style &amp; Smart Clothing Tools</title>
+    <meta
+      name="description"
+      content="Discover Your Style. Dress With Confidence. Smart online fashion tools for outfit planning, clothing measurements, colour matching, wardrobe organization and personal styling."
+    />
+    <link rel="canonical" href="https://rajfashionbox.online/" />
+    <meta property="og:site_name" content="RajFashionBox" />
+    <meta property="og:title" content="RajFashionBox — Explore Fashion, Style & Smart Clothing Tools" />
+    <meta
+      property="og:description"
+      content="Smart online fashion tools for outfit planning, clothing measurements, colour matching, wardrobe organization and personal styling."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rajfashionbox.online/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RajFashionBox — Smart Online Fashion & Styling Tools" />
+    <meta
+      name="twitter:description"
+      content="Free, privacy-first fashion calculators, size converters, colour matching tools, and wardrobe planners by Raj Singh Sengar."
+    />
+    <meta name="theme-color" content="#35152D" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rfb_theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://rajfashionbox.online/#organization",
+            "name": "RajFashionBox",
+            "url": "https://rajfashionbox.online/",
+            "founder": {
+              "@type": "Person",
+              "name": "Raj Singh Sengar"
+            },
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "RajToolBox Network"
+            },
+            "description": "Smart online fashion tools for outfit planning, clothing measurements, colour matching, wardrobe organization and personal styling."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://rajfashionbox.online/#website",
+            "url": "https://rajfashionbox.online/",
+            "name": "RajFashionBox",
+            "description": "Discover Your Style. Dress With Confidence.",
+            "publisher": {
+              "@id": "https://rajfashionbox.online/#organization"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://rajfashionbox.online/tools?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#29202A] dark:bg-[#17111A] dark:text-[#F5EFEA] antialiased selection:bg-[#C98591]/25 selection:text-[#35152D] dark:selection:text-[#FAF7F2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
